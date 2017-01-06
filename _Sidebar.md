@@ -1,2 +1,2 @@
-* Прецеденты[GitHub](https://github.com/sergshloyda/POS/wiki/Поиск)
-* Поиск
+* Прецеденты
+* [Поиск](https://github.com/sergshloyda/POS/wiki/Поиск)
