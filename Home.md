@@ -1,11 +1,8 @@
 Welcome to the POS wiki!
 Работа Инженера - создавать документацию.
 <dl>
-  <dt><strong>User story</strong></dt>
-  <dd>Описание прецедентов и требований к программе</dd>
-  <dt><strong>Easier to use</strong></dt>
-  <dd>We've changed the product so that it's much easier to use!</dd>
-  <dt><strong>Safe for kids</strong></dt>
-  <dd>You can leave your kids alone in a room with this product and they
-      won't get hurt (not a guarantee).</dd>
-</dl>
+  <dt><strong>Прецеденты</strong></dt>
+  <dd>Здесь будут описаны требования  к разрабатываемому ПО(User story)</dd>
+  <dt><strong>Диаграммы</strong></dt>
+  <dd>В разделе будут представлены диаграммы классов и последовательностей</dd>
+ </dl>
